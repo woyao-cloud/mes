@@ -38,6 +38,7 @@ logs/
 *.orig
 
 *.class
+**/*.class
 # Database
 data/
 **/data/
