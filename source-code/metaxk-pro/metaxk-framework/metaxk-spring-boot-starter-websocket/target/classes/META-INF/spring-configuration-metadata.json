@@ -1,0 +1,30 @@
+{
+  "groups": [
+    {
+      "name": "metaxk.websocket",
+      "type": "io.metaxk.framework.websocket.config.WebSocketProperties",
+      "sourceType": "io.metaxk.framework.websocket.config.WebSocketProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "metaxk.websocket.max-online-count",
+      "type": "java.lang.Integer",
+      "description": "默认最多允许同时在线用户数",
+      "sourceType": "io.metaxk.framework.websocket.config.WebSocketProperties"
+    },
+    {
+      "name": "metaxk.websocket.path",
+      "type": "java.lang.String",
+      "description": "路径",
+      "sourceType": "io.metaxk.framework.websocket.config.WebSocketProperties"
+    },
+    {
+      "name": "metaxk.websocket.session-map",
+      "type": "java.lang.Boolean",
+      "description": "是否保存session",
+      "sourceType": "io.metaxk.framework.websocket.config.WebSocketProperties"
+    }
+  ],
+  "hints": []
+}

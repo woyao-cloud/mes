@@ -1,0 +1,130 @@
+{
+  "groups": [
+    {
+      "name": "metaxk.swagger",
+      "type": "io.metaxk.framework.swagger.config.SwaggerProperties",
+      "sourceType": "io.metaxk.framework.swagger.config.SwaggerProperties"
+    },
+    {
+      "name": "metaxk.web",
+      "type": "io.metaxk.framework.web.config.WebProperties",
+      "sourceType": "io.metaxk.framework.web.config.WebProperties"
+    },
+    {
+      "name": "metaxk.web.admin-api",
+      "type": "io.metaxk.framework.web.config.WebProperties$Api",
+      "sourceType": "io.metaxk.framework.web.config.WebProperties",
+      "sourceMethod": "public io.metaxk.framework.web.config.WebProperties.Api getAdminApi() "
+    },
+    {
+      "name": "metaxk.web.admin-ui",
+      "type": "io.metaxk.framework.web.config.WebProperties$Ui",
+      "sourceType": "io.metaxk.framework.web.config.WebProperties",
+      "sourceMethod": "public io.metaxk.framework.web.config.WebProperties.Ui getAdminUi() "
+    },
+    {
+      "name": "metaxk.web.app-api",
+      "type": "io.metaxk.framework.web.config.WebProperties$Api",
+      "sourceType": "io.metaxk.framework.web.config.WebProperties",
+      "sourceMethod": "public io.metaxk.framework.web.config.WebProperties.Api getAppApi() "
+    },
+    {
+      "name": "metaxk.xss",
+      "type": "io.metaxk.framework.xss.config.XssProperties",
+      "sourceType": "io.metaxk.framework.xss.config.XssProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "metaxk.swagger.author",
+      "type": "java.lang.String",
+      "description": "作者",
+      "sourceType": "io.metaxk.framework.swagger.config.SwaggerProperties"
+    },
+    {
+      "name": "metaxk.swagger.description",
+      "type": "java.lang.String",
+      "description": "描述",
+      "sourceType": "io.metaxk.framework.swagger.config.SwaggerProperties"
+    },
+    {
+      "name": "metaxk.swagger.email",
+      "type": "java.lang.String",
+      "description": "email",
+      "sourceType": "io.metaxk.framework.swagger.config.SwaggerProperties"
+    },
+    {
+      "name": "metaxk.swagger.license",
+      "type": "java.lang.String",
+      "description": "license",
+      "sourceType": "io.metaxk.framework.swagger.config.SwaggerProperties"
+    },
+    {
+      "name": "metaxk.swagger.license-url",
+      "type": "java.lang.String",
+      "description": "license-url",
+      "sourceType": "io.metaxk.framework.swagger.config.SwaggerProperties"
+    },
+    {
+      "name": "metaxk.swagger.title",
+      "type": "java.lang.String",
+      "description": "标题",
+      "sourceType": "io.metaxk.framework.swagger.config.SwaggerProperties"
+    },
+    {
+      "name": "metaxk.swagger.url",
+      "type": "java.lang.String",
+      "description": "url",
+      "sourceType": "io.metaxk.framework.swagger.config.SwaggerProperties"
+    },
+    {
+      "name": "metaxk.swagger.version",
+      "type": "java.lang.String",
+      "description": "版本",
+      "sourceType": "io.metaxk.framework.swagger.config.SwaggerProperties"
+    },
+    {
+      "name": "metaxk.web.admin-api.controller",
+      "type": "java.lang.String",
+      "description": "Controller 所在包的 Ant 路径规则 主要目的是，给该 Controller 设置指定的 {@link #prefix}",
+      "sourceType": "io.metaxk.framework.web.config.WebProperties$Api"
+    },
+    {
+      "name": "metaxk.web.admin-api.prefix",
+      "type": "java.lang.String",
+      "description": "API 前缀，实现所有 Controller 提供的 RESTFul API 的统一前缀 意义：通过该前缀，避免 Swagger、Actuator 意外通过 Nginx 暴露出来给外部，带来安全性问题      这样，Nginx 只需要配置转发到 \/api\/* 的所有接口即可。 @see MetaxkWebAutoConfiguration#configurePathMatch(PathMatchConfigurer)",
+      "sourceType": "io.metaxk.framework.web.config.WebProperties$Api"
+    },
+    {
+      "name": "metaxk.web.admin-ui.url",
+      "type": "java.lang.String",
+      "description": "访问地址",
+      "sourceType": "io.metaxk.framework.web.config.WebProperties$Ui"
+    },
+    {
+      "name": "metaxk.web.app-api.controller",
+      "type": "java.lang.String",
+      "description": "Controller 所在包的 Ant 路径规则 主要目的是，给该 Controller 设置指定的 {@link #prefix}",
+      "sourceType": "io.metaxk.framework.web.config.WebProperties$Api"
+    },
+    {
+      "name": "metaxk.web.app-api.prefix",
+      "type": "java.lang.String",
+      "description": "API 前缀，实现所有 Controller 提供的 RESTFul API 的统一前缀 意义：通过该前缀，避免 Swagger、Actuator 意外通过 Nginx 暴露出来给外部，带来安全性问题      这样，Nginx 只需要配置转发到 \/api\/* 的所有接口即可。 @see MetaxkWebAutoConfiguration#configurePathMatch(PathMatchConfigurer)",
+      "sourceType": "io.metaxk.framework.web.config.WebProperties$Api"
+    },
+    {
+      "name": "metaxk.xss.enable",
+      "type": "java.lang.Boolean",
+      "description": "是否开启，默认为 true",
+      "sourceType": "io.metaxk.framework.xss.config.XssProperties"
+    },
+    {
+      "name": "metaxk.xss.exclude-urls",
+      "type": "java.util.List<java.lang.String>",
+      "description": "需要排除的 URL，默认为空",
+      "sourceType": "io.metaxk.framework.xss.config.XssProperties"
+    }
+  ],
+  "hints": []
+}

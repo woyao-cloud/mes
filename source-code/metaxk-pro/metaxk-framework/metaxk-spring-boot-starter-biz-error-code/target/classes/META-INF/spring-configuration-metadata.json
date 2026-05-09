@@ -1,0 +1,24 @@
+{
+  "groups": [
+    {
+      "name": "metaxk.error-code",
+      "type": "io.metaxk.framework.errorcode.config.ErrorCodeProperties",
+      "sourceType": "io.metaxk.framework.errorcode.config.ErrorCodeProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "metaxk.error-code.constants-class-list",
+      "type": "java.util.List<java.lang.String>",
+      "description": "错误码枚举类",
+      "sourceType": "io.metaxk.framework.errorcode.config.ErrorCodeProperties"
+    },
+    {
+      "name": "metaxk.error-code.enable",
+      "type": "java.lang.Boolean",
+      "description": "是否开启",
+      "sourceType": "io.metaxk.framework.errorcode.config.ErrorCodeProperties"
+    }
+  ],
+  "hints": []
+}

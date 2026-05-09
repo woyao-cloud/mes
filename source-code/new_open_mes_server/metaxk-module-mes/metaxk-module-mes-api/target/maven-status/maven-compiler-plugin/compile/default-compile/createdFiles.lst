@@ -1,0 +1,16 @@
+io\metaxk\module\mes\api\sku\dto\ProductSkuUpdateStockReqDTO.class
+io\metaxk\module\mes\enums\delivery\DeliveryTypeEnum.class
+io\metaxk\module\mes\enums\spu\ProductSpuStatusEnum.class
+io\metaxk\module\mes\api\package-info.class
+io\metaxk\module\mes\enums\spu\ProductSpuSpecTypeEnum.class
+io\metaxk\module\mes\api\property\dto\ProductPropertyValueDetailRespDTO.class
+io\metaxk\module\mes\api\spu\ProductSpuApi.class
+io\metaxk\module\mes\api\property\ProductPropertyValueApi.class
+io\metaxk\module\mes\api\sku\dto\ProductSkuUpdateStockReqDTO$Item.class
+io\metaxk\module\mes\api\sku\ProductSkuApi.class
+io\metaxk\module\mes\enums\comment\ProductCommentAuditStatusEnum.class
+io\metaxk\module\mes\api\spu\dto\ProductSpuRespDTO.class
+io\metaxk\module\mes\api\sku\dto\ProductSkuRespDTO$Property.class
+io\metaxk\module\mes\enums\ErrorCodeConstants.class
+io\metaxk\module\mes\api\sku\dto\ProductSkuRespDTO.class
+io\metaxk\module\mes\enums\group\ProductGroupStyleEnum.class

@@ -1,0 +1,15 @@
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\aop\DataPermissionContextHolder.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\rule\dept\package-info.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\annotation\DataPermission.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\rule\dept\DeptDataPermissionRule.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\rule\DataPermissionRule.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\util\DataPermissionUtils.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\rule\dept\DeptDataPermissionRuleCustomizer.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\config\MetaxkDataPermissionAutoConfiguration.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\db\DataPermissionDatabaseInterceptor.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\rule\DataPermissionRuleFactory.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\rule\DataPermissionRuleFactoryImpl.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\package-info.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\aop\DataPermissionAnnotationInterceptor.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\config\MetaxkDeptDataPermissionAutoConfiguration.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-framework\metaxk-spring-boot-starter-biz-data-permission\src\main\java\io\metaxk\framework\datapermission\core\aop\DataPermissionAnnotationAdvisor.java

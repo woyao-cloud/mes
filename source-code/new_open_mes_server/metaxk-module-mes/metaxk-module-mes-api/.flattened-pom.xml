@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>io.metaxk.boot</groupId>
+    <artifactId>metaxk-module-mes</artifactId>
+    <version>1.7.1-snapshot</version>
+  </parent>
+  <groupId>io.metaxk.boot</groupId>
+  <artifactId>metaxk-module-mes-api</artifactId>
+  <version>1.7.1-snapshot</version>
+  <name>${project.artifactId}</name>
+  <description>mes 模块 API，暴露给其它模块调用</description>
+  <dependencies>
+    <dependency>
+      <groupId>io.metaxk.boot</groupId>
+      <artifactId>metaxk-common</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>org.springframework.boot</groupId>
+      <artifactId>spring-boot-starter-validation</artifactId>
+      <optional>true</optional>
+    </dependency>
+    <dependency>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+    </dependency>
+  </dependencies>
+</project>

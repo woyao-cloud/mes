@@ -1,0 +1,14 @@
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\api\package-info.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\api\property\dto\ProductPropertyValueDetailRespDTO.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\api\property\ProductPropertyValueApi.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\api\sku\dto\ProductSkuRespDTO.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\api\sku\dto\ProductSkuUpdateStockReqDTO.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\api\sku\ProductSkuApi.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\api\spu\dto\ProductSpuRespDTO.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\api\spu\ProductSpuApi.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\enums\comment\ProductCommentAuditStatusEnum.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\enums\delivery\DeliveryTypeEnum.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\enums\ErrorCodeConstants.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\enums\group\ProductGroupStyleEnum.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\enums\spu\ProductSpuSpecTypeEnum.java
+D:\javaProjects\xingkong-mes\source-code\new_open_mes_server\metaxk-module-mes\metaxk-module-mes-api\src\main\java\io\metaxk\module\mes\enums\spu\ProductSpuStatusEnum.java

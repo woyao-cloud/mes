@@ -1,0 +1,12 @@
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\enums\definition\BpmModelFormTypeEnum.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\enums\task\BpmProcessInstanceStatusEnum.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\enums\task\BpmProcessInstanceDeleteReasonEnum.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\api\task\dto\BpmProcessInstanceCreateReqDTO.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\enums\definition\BpmTaskAssignRuleTypeEnum.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\api\task\BpmProcessInstanceApi.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\enums\DictTypeConstants.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\enums\task\BpmProcessInstanceResultEnum.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\enums\message\BpmMessageEnum.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\api\package-info.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\enums\definition\BpmTaskRuleScriptEnum.java
+D:\javaProjects\xingkong-mes\source-code\metaxk-pro\metaxk-module-bpm\metaxk-module-bpm-api\src\main\java\io\metaxk\module\bpm\enums\ErrorCodeConstants.java

@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "name": "metaxk-mes",
+      "type": "io.metaxk.module.mes.config.MesConfig",
+      "sourceType": "io.metaxk.module.mes.config.MesConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "metaxk-mes.copyright-year",
+      "type": "java.lang.String",
+      "description": "版权年份",
+      "sourceType": "io.metaxk.module.mes.config.MesConfig"
+    },
+    {
+      "name": "metaxk-mes.demo-enabled",
+      "type": "java.lang.Boolean",
+      "description": "实例演示开关",
+      "sourceType": "io.metaxk.module.mes.config.MesConfig",
+      "defaultValue": false
+    },
+    {
+      "name": "metaxk-mes.name",
+      "type": "java.lang.String",
+      "description": "项目名称",
+      "sourceType": "io.metaxk.module.mes.config.MesConfig"
+    },
+    {
+      "name": "metaxk-mes.version",
+      "type": "java.lang.String",
+      "description": "版本",
+      "sourceType": "io.metaxk.module.mes.config.MesConfig"
+    }
+  ],
+  "hints": []
+}

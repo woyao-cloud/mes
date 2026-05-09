@@ -1,0 +1,11 @@
+{
+  "groups": [
+    {
+      "name": "metaxk.tracer",
+      "type": "io.metaxk.framework.tracer.config.TracerProperties",
+      "sourceType": "io.metaxk.framework.tracer.config.TracerProperties"
+    }
+  ],
+  "properties": [],
+  "hints": []
+}
