@@ -37,6 +37,7 @@ logs/
 *.bak
 *.orig
 
+*.class
 # Database
 data/
 **/data/
